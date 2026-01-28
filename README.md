@@ -1,4 +1,4 @@
-# 32-bit Pipelined MIPS Processor
+# Microprocessor-without-Interlocked-Pipelined-Stage
 
 ## Project Overview
 This project consists of the design and implementation of a **32-bit Pipelined MIPS Processor**. Developed at the Technical University of Cluj-Napoca (2024-2025), the processor features a classic segmented data path capable of executing complex instructions across 5 pipeline stages.
